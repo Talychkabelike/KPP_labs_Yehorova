@@ -1,0 +1,167 @@
+@font-face {
+    font-family: 'Verdana_bold';
+    src: url('Fonts\verdana-font-family\verdana-bold.ttf') format('opentype');
+    font-weight: 700;
+    font-style: normal;
+}
+
+@font-face {
+    font-family: 'Verdana_regular';
+    src: url('Fonts\verdana-font-family\verdana.ttf') format('opentype');
+    font-weight: 400;
+    font-style: normal;
+}
+
+/* 
+*{
+    outline: 1px solid red;
+} */
+
+body{
+    width: 100%;
+    font-size: 100%;
+    font-family: 'Verdana_regular', sans-serif;
+}
+
+.container{
+    width: 100%;
+    max-width: 1366px;
+    margin: 0 auto;
+    padding:49px 150px 20px;
+    box-sizing: border-box;
+    background-image: url(Images/background.png);
+}
+
+header{
+    margin-bottom: 45px;
+    display:flow-root;
+}
+
+.logo{
+    display: block;
+    text-decoration: none;
+    float:inline-start;
+    color:white;
+}
+
+.logo::before{
+    content: url(Images/logo_white.png);
+}
+
+.logo:hover{
+    filter: invert(48%) sepia(87%) saturate(2250%) hue-rotate(345deg) brightness(98%) contrast(93%);
+}
+
+.logo div{
+   display: inline-block; 
+}
+
+.logo .first{
+    font-family: 'Verdana_bold', sans-serif;
+    font-size: 29px;
+    text-transform: uppercase;
+}
+
+.logo .second{
+    font-family: 'Verdana_bold', sans-serif;
+    font-size: 18px;
+    text-transform: uppercase;
+}
+
+.info-header{
+    float:inline-end;
+    text-align: right;
+    margin-top: 11px;
+}
+
+.info-header p{
+    font-size: 18px;
+    color:white;
+}
+
+main{
+    display:flow-root;
+    margin-bottom:3px;
+}
+
+.card-link{
+    display:block;
+    text-decoration: none;
+    float:left;
+    margin-right: 65px;
+    margin-bottom: 58px;
+    text-align: center;
+}
+
+.card-link:nth-child(3n) {
+    margin-right: 0;
+}
+
+.card-link:hover .card-box-hover{
+    transform: translateY(0);
+    z-index: 1;
+    opacity: 1;
+}
+
+.card-link:hover h3{
+    color:#f26522;
+}
+
+.card{
+    border: 2px solid transparent;
+    border-image-source: linear-gradient(white,black);
+    border-image-slice: 1;
+    box-sizing: border-box;
+    width: 312px;
+    height: 204px; 
+    margin-bottom: 21px;
+    position: relative;
+}
+
+.card-box-hover{
+    display:flex;
+    justify-content: space-between;
+    align-items: flex-end;
+    position: absolute;
+    inset: auto -2px -2px -2px;
+    color:white;
+    background-color: #f26522;
+    z-index: -1;
+    padding: 16px 18px 17px 22px;
+    opacity: 0;
+    transform: translateY(50%); 
+    transition: transform 0.2s ease-out, opacity 0.25s ease-in;
+}
+
+.price{
+    text-align: left;
+}
+
+.details{
+    height: 100%;
+    align-content: end;
+}
+
+.details span{
+    margin-right: 15px;
+}
+
+.details::after{
+    content: url(Images/Arrow.png)
+}
+
+.card-link h3{   
+    font-family: 'Verdana_regular', sans-serif;
+    font-size: 18px;
+    color:white;
+}
+
+footer{
+    text-align: center;
+}
+
+footer p{
+    font-family: 'Verdana_regular', sans-serif;
+    font-size: 12px;
+    color:white;
+}
