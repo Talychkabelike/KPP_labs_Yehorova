@@ -1,0 +1,296 @@
+
+@import url('https://fonts.googleapis.com/css2?family=Open+Sans:ital,wght@0,300..800;1,300..800&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Roboto:wght@100..900&display=swap');
+
+
+body{
+    font-size: 100%;
+    font-family: 'Open Sans', sans-serif;
+    font-weight: 600; /* Open Sans SemiBold , regular - 400, bold - 700*/
+}
+
+.container{
+    max-width: 1000px;
+    margin: 0 auto;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    box-sizing: border-box;
+    flex-direction: column;
+}
+
+header{
+    background-color: #fff;
+    padding: 37px 0 39px;
+    position: absolute;
+    top: 32px;
+    width: 100%;
+    z-index: 1;
+    box-shadow: 0 12px 15px rgba(0, 0, 0, 0.25);
+
+    & .container{
+    justify-content: space-between;
+    flex-direction: row;
+    }
+}
+
+
+
+.logo{
+    display: flex;
+    align-items: center;
+    font-weight: 400;
+    font-size: 36px;
+    color:#687279;
+    text-decoration: none;
+
+    & p{
+    font-size: 32px;
+    font-weight: 300;
+    }
+
+    & span{
+    font-weight: 700;
+    font-size: 36px;
+    color:#14afca;
+    text-transform: uppercase;
+    letter-spacing: -2px;
+    }
+}
+
+ul{
+    display: flex;
+    align-items: center;
+    gap:56px;
+}
+
+.nav-menu{
+    color:#3e4c4e;
+    font-size: 15px;
+    font-weight: 700;
+    text-decoration: none;
+    text-transform: uppercase;
+}
+
+.what-blue{
+    color:#14afca;
+}
+
+.section-title{
+    background-image: url(Images/bg1.jpg);
+    background-size: cover;
+    background-repeat: no-repeat;
+    background-color: rgba(0, 0, 0, 0.8);
+    background-blend-mode: darken;
+    position: relative;
+    padding: 315px 0 168px;
+
+    animation: spin linear both;
+    animation-timeline: scroll();
+    animation-range: entry 0% exit 100% cover 30%;
+
+    clip-path: polygon(
+        0 0,                        /* верх-лево */
+        100% 0,                     /* верх-право */
+        100% calc(100% - 80px),     /* низ-право (поднят на 60px) */
+        50% 100%,                   /* низ-центр (острие вниз) */
+        0 calc(100% - 80px)         /* низ-лево (поднят на 60px) */
+    );
+
+    & h1{
+    color:#fff;
+    font-weight: 700;
+    font-size: 52px;
+    line-height: 75px;
+    text-transform: uppercase;
+    text-align: center;
+    }
+}
+
+h2{
+    font-family: 'Roboto', sans-serif;
+    color:#14afca;
+    font-weight: 700;
+    font-size: 60px;
+    line-height: 75px;
+    text-transform: uppercase;
+    text-align: center;
+    margin-bottom: 8px;
+}
+
+h3{
+    color:#424f57;
+    font-weight: 600;
+    font-size: 18px;
+    text-align: center;
+    margin-bottom: 43px;
+}
+
+p{
+    font-family: 'Roboto', sans-serif;
+    color:#424f57;
+    font-weight: 400;
+    font-size: 16px;
+    line-height: 30px;
+    text-align: center;
+}
+
+img{
+    max-width: 100%;
+}
+
+.section-what{
+    padding: 95px 0;
+}
+
+.section-companies{
+    background-image: url(Images/bg2.jpg);
+    background-size: cover;
+    background-position: center -548px;
+    background-repeat: no-repeat;
+    background-color: rgba(0, 0, 0, 0.9);
+    background-blend-mode: darken;
+    padding: 135px 0 175px;
+
+    animation: spin2 linear both;
+    animation-timeline: scroll();
+    animation-range: entry 0% exit 100% cover 30%;
+
+    clip-path: polygon(
+        0 0,                        /* верх-лево */
+        50% 60px,                   /* верх-центр (вдавлен вниз на 60px) */
+        100% 0,                     /* верх-право */
+        100% calc(100% - 60px),     /* низ-право (поднят на 60px) */
+        50% 100%,                   /* низ-центр (острие вниз) */
+        0 calc(100% - 60px)         /* низ-лево (поднят на 60px) */
+    );
+
+    & h3{
+    color:#fff;
+    }
+
+    & .brands{
+    display: grid;
+    grid-template-columns: repeat(4,1fr);
+    row-gap:122px;
+    column-gap: 54px;
+    justify-items: center;
+    align-items: center;
+    }
+}
+
+.section-meetUs{
+    padding: 50px 0;
+
+    & .people-cards{
+    display: grid;
+    grid-template-columns: repeat(3,1fr);
+    column-gap: 54px;
+    justify-items: center;
+    align-items: center;
+    }
+
+    & .card{
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    gap: 28px;
+    }
+}
+
+.section-testimonials{
+    background-image: url(Images/bg3.jpg);
+    background-size: cover;
+    background-repeat: no-repeat;
+    background-color: rgba(0, 0, 0, 0.8);
+    background-blend-mode: darken;
+    padding: 199px 0 175px;
+
+    animation: spin3 linear both;
+    animation-timeline: scroll();
+    animation-range: entry 0% exit 100% cover 30%;
+
+    clip-path: polygon(
+        0 0,                        /* верх-лево */
+        50% 80px,                   /* верх-центр (вдавлен вниз на 60px) */
+        100% 0,                     /* верх-право */
+        100% calc(100% - 80px),     /* низ-право (поднят на 60px) */
+        50% 100%,                   /* низ-центр (острие вниз) */
+        0 calc(100% - 80px)         /* низ-лево (поднят на 60px) */
+    );
+
+    & .container{
+    position: relative;
+    }
+
+    & h3{
+    color:#fff;
+    }
+
+    & p{
+    font-family: "Open Sans", sans-serif;
+    font-style: italic;
+    color:#d3cccc;
+    line-height: 28px;
+    }
+
+    & .name{
+    color:#fff;
+    line-height: 24px;
+    font-size: 18px;
+    font-weight: 600;
+    position: absolute;
+    bottom: -40px;
+    right: 200px;
+    }
+
+}
+
+.section-why{
+    padding: 100px 0;
+
+    & .innovation{
+    font-weight: 700;
+    font-size: 30px;
+    line-height: 48px;
+    margin-bottom: 114px;
+    }
+
+    & p{
+    font-family: "Open Sans", sans-serif;
+    color:#3d3c3c;
+    font-weight: 600;
+    }
+
+    & b{
+    font-weight: 700;
+    }
+}
+
+@keyframes spin {
+    from {
+        background-position-y: 0%;
+    }
+    to {
+        background-position-y: 400%;
+    }
+}
+
+@keyframes spin2 {
+    from {
+        background-position-y: 0%;
+    }
+    to {
+        background-position-y: 80%;
+    }
+}
+
+@keyframes spin3 {
+    from {
+        background-position-y: 0%;
+    }
+    to {
+        background-position-y: 100%;
+    }
+}
